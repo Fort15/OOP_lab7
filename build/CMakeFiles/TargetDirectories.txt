@@ -1,0 +1,4 @@
+/home/maks-alex/OOP/lab7/build/CMakeFiles/lab7_lib.dir
+/home/maks-alex/OOP/lab7/build/CMakeFiles/lab7.dir
+/home/maks-alex/OOP/lab7/build/CMakeFiles/edit_cache.dir
+/home/maks-alex/OOP/lab7/build/CMakeFiles/rebuild_cache.dir
