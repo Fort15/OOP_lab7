@@ -1,1 +1,0 @@
-/usr/bin/g++-14 CMakeFiles/lab_07.dir/main.cpp.o CMakeFiles/lab_07.dir/src/npc.cpp.o CMakeFiles/lab_07.dir/src/knight.cpp.o CMakeFiles/lab_07.dir/src/dragon.cpp.o CMakeFiles/lab_07.dir/src/elf.cpp.o -o lab_07 
